@@ -13,6 +13,9 @@ pi-gen/
 # Build outputs
 *.img
 *.zip
+*.log
+build/
+dist/
 deploy/
 
 # OS / editor
