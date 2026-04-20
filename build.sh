@@ -6,7 +6,8 @@ cd "$HERE"
 
 # Clone pi-gen if absent
 if [ ! -d pi-gen ]; then
-    git clone --depth 1 --branch arm https://github.com/RPi-Distro/pi-gen.git pi-gen
+    # Upstream renamed the 32-bit branch; `bookworm` tracks armhf Bookworm.
+    git clone --depth 1 --branch bookworm https://github.com/RPi-Distro/pi-gen.git pi-gen
 fi
 
 # Sync app source into the stage
