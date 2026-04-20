@@ -1,0 +1,27 @@
+[Unit]
+Description=ToddlerSmash
+After=multi-user.target sound.target systemd-user-sessions.service
+Conflicts=getty@tty1.service
+
+[Service]
+Type=simple
+User=pi
+Group=pi
+SupplementaryGroups=audio video input tty
+WorkingDirectory=/opt/toddlersmash
+Environment=SDL_VIDEODRIVER=fbcon
+Environment=SDL_FBDEV=/dev/fb0
+Environment=SDL_AUDIODRIVER=alsa
+Environment=SDL_NOMOUSE=0
+Environment=PYGAME_HIDE_SUPPORT_PROMPT=1
+ExecStart=/usr/bin/python3 /opt/toddlersmash/main.py
+Restart=always
+RestartSec=1
+StandardInput=tty
+StandardOutput=tty
+TTYPath=/dev/tty1
+TTYReset=yes
+TTYVHangup=yes
+
+[Install]
+WantedBy=multi-user.target

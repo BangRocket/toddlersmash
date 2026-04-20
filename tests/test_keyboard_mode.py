@@ -1,6 +1,4 @@
 """Tests for KeyboardMode — covers event -> state transitions, not rendering."""
-from unittest.mock import MagicMock
-
 import pygame
 
 from app.engine.asset_bank import AssetBank

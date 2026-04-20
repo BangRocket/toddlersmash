@@ -1,0 +1,14 @@
+IMG_NAME='ToddlerSmash'
+RELEASE='bookworm'
+DEPLOY_ZIP=1
+LOCALE_DEFAULT='en_US.UTF-8'
+TARGET_HOSTNAME='toddlersmash'
+KEYBOARD_KEYMAP='us'
+KEYBOARD_LAYOUT='English (US)'
+TIMEZONE_DEFAULT='America/New_York'
+FIRST_USER_NAME='pi'
+FIRST_USER_PASS='changeme'
+DISABLE_FIRST_BOOT_USER_RENAME=1
+ENABLE_SSH=1
+STAGE_LIST='stage0 stage1 stage2 stage-toddlersmash'
+ARCH='armhf'

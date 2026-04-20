@@ -1,0 +1,8 @@
+# ToddlerSmash boot customization
+disable_splash=1
+boot_delay=0
+dtoverlay=disable-bt
+hdmi_force_hotplug=1
+gpu_mem=128
+# Force HDMI audio (safer default than jack since toddler can't see cables)
+hdmi_drive=2
