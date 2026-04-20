@@ -1,0 +1,15 @@
+services:
+  apt-cacher-ng:
+    image: sameersbn/apt-cacher-ng:latest
+    container_name: apt-cacher-ng
+    restart: unless-stopped
+    ports:
+      - "3142:3142"
+    volumes:
+      - apt-cache:/var/cache/apt-cacher-ng
+    environment:
+      - TZ=America/New_York
+
+volumes:
+  apt-cache:
+    driver: local
