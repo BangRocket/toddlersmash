@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# pi-gen artifacts (large)
+pi-gen/
+!pi-gen/.gitkeep
+
+# Build outputs
+*.img
+*.zip
+deploy/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# QEMU scratch
+/tmp/toddlersmash-*
