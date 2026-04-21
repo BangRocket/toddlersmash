@@ -15,9 +15,11 @@ rm -rf stage-toddlersmash/00-install-app/files/opt/toddlersmash
 mkdir -p stage-toddlersmash/00-install-app/files/opt/toddlersmash
 cp -r app/* stage-toddlersmash/00-install-app/files/opt/toddlersmash/
 
-# Link stage + config into pi-gen
+# Copy stage + config into pi-gen. Docker build mounts only pi-gen/, so a symlink
+# pointing outside that tree (the obvious alternative) dangles inside the container.
 cp config pi-gen/config
-ln -sfn "$HERE/stage-toddlersmash" pi-gen/stage-toddlersmash
+rm -rf pi-gen/stage-toddlersmash
+cp -rL stage-toddlersmash pi-gen/stage-toddlersmash
 
 # Mark stages we DO want to export — we only want the final stage exported
 touch stage-toddlersmash/EXPORT_IMAGE
