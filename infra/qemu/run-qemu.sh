@@ -26,7 +26,7 @@ MNT=$(mktemp -d)
 LOOP=$(sudo losetup -Pf --show "$WORK_IMG")
 sudo mount "${LOOP}p1" "$MNT"
 cp "$MNT/kernel7.img" /tmp/toddlersmash-kernel.img
-cp "$MNT/bcm2836-rpi-2-b.dtb" /tmp/toddlersmash.dtb
+cp "$MNT/bcm2709-rpi-2-b.dtb" /tmp/toddlersmash.dtb
 sudo umount "$MNT"
 sudo losetup -d "$LOOP"
 rmdir "$MNT"
